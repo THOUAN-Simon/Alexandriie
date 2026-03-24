@@ -1,0 +1,87 @@
+
+#form-catalogue-centering {
+    display: flex;
+    justify-content: center;
+}
+
+#form-catalogue-box {
+    border: 2px black solid;
+    padding: 0px 20px 0px 20px;
+    border-radius: 20px;
+}
+
+#titre-catalogue {
+    margin: 10px 5px 10px 5px;
+}
+
+
+#auteur-editeur-filtres {
+    display: flex;
+    gap: 10px;
+    margin: 5px;
+}
+
+#categorie-filtre {
+    margin: 10px 5px 10px 5px;
+    flex: 1;
+}
+
+#submit-button-box {
+    display: flex;
+    justify-content: end;
+    margin: 10px;
+}
+
+#submit-form-button {
+    padding: 10px;
+}
+
+select,
+::picker(select) {
+appearance: base-select;
+}
+
+select {
+    border: 2px solid #ddd;
+    background: #eee;
+    padding: 10px;
+    transition: 0.4s;
+}
+
+select:hover,
+select:focus {
+    background: #ddd;
+}
+
+#select-categorie {
+    width: 500px;
+}
+
+#res-catalog {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    padding: 10px;
+    border: solid black;
+    background-color: darkmagenta;
+    border-radius: 20px;
+}
+
+#n-resultat-recherche {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#n-resultat-boite-afficher {
+
+    background-color: #ffffffff;
+    padding: 10px;
+    border: solid black 2px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+input {
+    min-height: 40px;
+}

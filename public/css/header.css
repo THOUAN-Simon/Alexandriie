@@ -1,0 +1,157 @@
+#header {
+    background-color: #01110A;
+    border-bottom: 4px solid #01110A;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    align-items: stretch;
+}
+
+
+#title-logo {
+    height:100px;
+}
+
+#header-start {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#header-logo-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    background-color: #BA2D0B;
+    padding: 20px;
+    border: 4px #01110A;
+    border-radius: 20px;
+    flex-shrink: 0;
+    margin: 20px;
+}
+
+#titre-page {
+    font-size: xx-large;
+}
+
+#navigation-bar {
+    flex: 1;
+    display: flex;
+    list-style-type: none;
+    gap: 6px;
+    justify-content: flex-end;
+    align-items:stretch;
+    
+}
+
+#nav-item {
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #FDFFFF;
+    box-shadow: 0 2px 5px #01110A;
+}
+
+#nav-item:hover {
+    background-color: #7E7F9A;
+}
+
+#right-side-logo {
+    display: flex;
+    flex : 1;
+    gap: 20px;
+}
+
+#navigation-bar-suite {
+    flex: 1;
+    display: flex;
+    list-style-type: none;
+    gap: 6px;
+    justify-content: flex-start;
+    align-items:stretch;
+}
+
+#connexion-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    margin: 20px;
+}
+
+.navbar a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.navbar a:hover{
+    background-color: #545457;
+}
+
+button:active {
+    transform: translateY(2px);
+}
+
+.connect-button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px;
+    font-size: large;
+}
+
+a:visited {
+    color:#FDFFFF;
+}
+
+a:hover {
+    color: rgb(146, 146, 146);
+}
+
+/* Responsive design */
+@media (max-width: 1100px) {
+    #header-start {
+        flex-direction: column;
+        width: 95%;
+        justify-content: center;
+        align-items: center;
+        gap: 3px;
+    }
+    #navigation-bar {
+        flex-direction: column;
+        width: 95%;
+        align-items:center;
+    }
+    #navigation-bar-suite {
+        flex-direction: column;
+        width: 95%;
+        align-items:center;
+    }
+
+    #right-side-logo {
+        flex-direction: column;
+        width: 95%;		
+        justify-content: center;
+        align-items: center;
+    }
+    
+    #img-container {
+        width: 120px;
+        align-self: center;
+    }
+    
+    
+    .disponible-div-article {
+        align-self: flex-start;
+    }
+
+    #header-logo-title {
+        order: -1;
+    }
+
+}

@@ -1,0 +1,15 @@
+#Environment variable
+env
+/vendor
+/vendor/*
+php/credentials.php
+config.php
+/html/quagga2/node_modules
+couvertures/small/*
+couvertures/medium/*
+couvertures/large/*
+bootstrap*
+js/quagga2
+html/quagga2
+package-lock.json
+node_modules

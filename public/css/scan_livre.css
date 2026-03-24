@@ -1,0 +1,74 @@
+
+#scanner-container {
+    margin: 50px;
+    padding: 30px;
+    border: 5px solid black;
+    border-radius: 20px;
+}
+
+#scanner {
+    margin: auto;
+    border: 2px solid black;
+    position: relative;
+    max-width: 1000px;   /* jamais plus large que l'écran */
+    height: auto;      /* conserve le ratio */
+    
+}
+
+#scanner video,
+#scanner canvas {
+    top: 50%; /* 50% depuis le haut */ 
+    left: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    display: block;
+    border: 2px solid black;
+    
+}
+
+
+#scanner video,
+#scanner canvas {
+    width: 100%;       /* s'adapte au conteneur */
+    height: auto;      /* garde le ratio */
+}
+
+#result {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin: 30px;
+}
+
+button {
+    padding: 20px;
+}
+
+#submit-button {
+
+    padding: 20px;
+}
+
+#form-isbn {
+    display: flex;
+    justify-self: center;
+    gap: 5px;
+    flex-direction: column;
+}
+
+#formulaire-insertion-livre {
+    display: flex;
+    justify-content: center;
+}
+
+h4 {
+    color: black;
+}

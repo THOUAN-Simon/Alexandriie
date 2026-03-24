@@ -1,0 +1,14 @@
+#article-div {
+color: purple;
+background-color: red;
+border: 2px solid black;
+border-radius: 50px;
+margin-left: auto;
+padding:1%;
+width: 50%;
+}
+
+#img-article {
+    display: block;
+    float: inline-start;
+}
